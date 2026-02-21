@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #6a5af9, #7b6df6);
+}
+
+/* Card */
+.card {
+    width: 450px;
+    background: #f5f5f5;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* Skill */
+.skill {
+    margin-bottom: 25px;
+}
+
+.skill span {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 8px;
+}
+
+/* Progress Bar */
+.progress {
+    background: #ddd;
+    height: 8px;
+    border-radius: 20px;
+    position: relative;
+    overflow: visible;
+}
+
+.progress-bar {
+    height: 8px;
+    background: #6a5af9;
+    border-radius: 20px;
+    position: relative;
+    width: 0;
+    animation: load 2s forwards;
+}
+
+/* Percentage Box */
+.progress-bar span {
+    position: absolute;
+    top: -30px;
+    right: 0;
+    background: #000;
+    color: #fff;
+    padding: 3px 6px;
+    font-size: 12px;
+    border-radius: 4px;
+}
+
+/* Individual Widths */
+.html { width: 90%; }
+.css { width: 60%; }
+.jquery { width: 85%; }
+.python { width: 50%; }
+.mysql { width: 75%; }
+
+/* Animation */
+@keyframes load {
+    from { width: 0; }
+}
